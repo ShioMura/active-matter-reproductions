@@ -1,0 +1,57 @@
+{
+  "question": "Do random and stripe initializations retain separated late-window structural statistics at fixed rho and A?",
+  "config": {
+    "L": 20,
+    "density": 0.5,
+    "persistence_A": [
+      1.0,
+      20.0
+    ],
+    "initializations": [
+      "random",
+      "stripe"
+    ],
+    "seeds": [
+      2026111901,
+      2026111902,
+      2026111903,
+      2026111904
+    ],
+    "sweeps": 5000,
+    "measure_every": 20,
+    "checkpoint_every": 500,
+    "local_window": 5,
+    "analysis_windows": [
+      [
+        3001,
+        4000
+      ],
+      [
+        4001,
+        5000
+      ]
+    ]
+  },
+  "model": "Original PEP core unchanged; periodic square lattice; exclusion only; fixed N; tumble before directed hop; random sequential selection with replacement.",
+  "initialization": "Random: uniform fixed-N occupation. Stripe: first 10 complete rows occupied. Both: independent isotropic orientations. Only this stripe orientation is tested.",
+  "rng": "PCG64 with SeedSequence([seed, A_index, initialization_index, stream]); stream 0 initializes, stream 1 updates. All 16 trajectory streams are distinct, not paired.",
+  "observations": "Every 20 sweeps including 0. Each late window has 50 correlated observations. The independent replication unit is a trajectory, not a snapshot.",
+  "observables": {
+    "S_low": "Mean squared Fourier fluctuation in the four smallest axial nonzero modes, divided by L^2.",
+    "local_density_variance": "Spatial population variance of overlapping periodic 5x5 local occupation fractions."
+  },
+  "technical_success": "All 16 trajectories complete 5000 sweeps, N conserved, all measurements finite, all recorded snapshots reproduce both observables, frozen code/protocol unchanged.",
+  "descriptive_rule": "For each A and observable, report four trajectory window means per initialization, their mean difference (stripe minus random), and ranges. Persistent sample separation is recorded only if the two ranges are disjoint with the SAME ordering in BOTH fixed late windows. Otherwise record NOT_RESOLVED_BY_RANGE_RULE. This is not a significance test, equivalence test or confidence interval.",
+  "additional_diagnostic": "Report each trajectory's later-minus-earlier mean without a stationarity threshold.",
+  "baseline": "A=1 isotropic SEP control. Analytic fixed-N uniform-occupation means: S_low=N(M-N)/(M(M-1)); local variance=rho(1-rho)(M-w^2)/(w^2(M-1)), M=L^2. These are equilibrium expectations, not an assertion that each finite trajectory has equilibrated.",
+  "uncertainty": "Four independent seeds per condition; correlated time series; finite lattice and finite time. Range overlap cannot establish equivalence, mixing or stationarity; separation does not prove distinct phases.",
+  "budget": {
+    "trajectories": 16,
+    "sweeps_per_trajectory": 5000,
+    "attempts_per_sweep": 200,
+    "total_attempts": 16000000
+  },
+  "stopping": "Stop at the fixed budget or first technical failure. No seed replacement, adaptive extension, threshold changes, phase fitting or training-data promotion.",
+  "prior_decisions": "Separate authorized initialization question motivated by the existing 500-sweep time-window diagnostic. Earlier STOP_FIXED_GRID_COMPLETE and Track B BOUNDED_METHOD_RESULT_AND_STOP remain unchanged.",
+  "authorized_scope": "User approved 16 trajectories: 2 A values x 2 initializations x 4 seeds, 5000 sweeps each."
+}

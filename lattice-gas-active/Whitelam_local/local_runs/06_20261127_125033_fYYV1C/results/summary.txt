@@ -1,0 +1,13 @@
+Same physical model and f4 as experiment 05. 48 independent new seeds per initial condition.
+Primary outcome: precision of random minus rectangular start, averaged over [7500,T).
+The interval must lie strictly within (-0.0001,+0.0001). The four preplanned looks share
+a total alpha budget of 0.10. These are approximate replicate-based Welch intervals.
+Fixed-width final 2500-unit windows are descriptive, with nominal 90% intervals.
+Old moving windows first crossed by the raw difference at T=2830, diff=-0.000062750, pointwise CI [-0.002882612, 0.002757112].
+Number of old sliding windows with the entire pointwise interval inside the margin: 0.
+     T  random_mean  rectangle_mean   difference        lower       upper  point_below  passes     nominal   fixed_diff  fixed_lower  fixed_upper     total_cpu_s   stage_wall_s  cumulative_wall_s
+ 10000  0.658076500     0.658655000 -0.000578500 -0.002686824 0.001529824        False   False 0.999000000 -0.000578500 -0.001609137  0.000452137   343.236560000   39.672555503       39.672555503
+ 60000  0.658148421     0.658153663 -0.000005242 -0.000423936 0.000413452         True   False 0.996000000  0.000054667 -0.000964819  0.001074152  2044.290794000  194.706292916      234.378848419
+200000  0.658177327     0.658164836  0.000012491 -0.000141428 0.000166410         True   False 0.975000000 -0.000517750 -0.001447916  0.000412416  6842.322735000  548.884337817      783.263186236
+500000  0.658212727     0.658176510  0.000036218 -0.000030484 0.000102919         True   False 0.930000000  0.000214042 -0.000834298  0.001262381 17012.498872000 1163.160395569     1946.423581805
+T is an averaging horizon, not a first equilibration time or the first crossing between scheduled looks.

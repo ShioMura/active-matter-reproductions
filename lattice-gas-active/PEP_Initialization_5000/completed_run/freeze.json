@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-19T16:54:49.131238+00:00",
+  "protocol_sha256": "b3ff42d593254a728f459a60b10342fcb4d7f257898e550a346a18ef547feee7",
+  "protocol_file_sha256": "e7df3f4e712b0b12049f1db91c6664d02644d194c3504ace4b4d31e628462876",
+  "source_sha256": {
+    "pep_core.py": "e97b2b2763692e8a67b3453f9dbd3215e1aa1a45eca2b6b13ae656752a48294b",
+    "initialization_test.py": "cb848de0a2c65718acf8c97c69838fe6ed4773cf964a147354ec775e8ae7c8f6"
+  }
+}

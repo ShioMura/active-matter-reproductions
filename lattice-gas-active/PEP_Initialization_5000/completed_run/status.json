@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETED",
+  "completed": 16,
+  "total_attempts": 16000000,
+  "elapsed_seconds": 55.85661859498941,
+  "stationarity_validated": false,
+  "training_data_qualified": false
+}

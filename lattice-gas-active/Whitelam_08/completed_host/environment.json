@@ -1,0 +1,12 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "compiler": "14.2.0",
+  "system": "Linux",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "archive05_sha256": "1fd88c19fc2f780b149a774df9da008f9c60246f18f38f98bd9e392d8ddc8478"
+}

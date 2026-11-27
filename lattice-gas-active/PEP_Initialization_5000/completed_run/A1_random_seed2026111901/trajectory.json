@@ -1,0 +1,28 @@
+{
+  "tag": "A1_random_seed2026111901",
+  "A": 1.0,
+  "alpha": 1.0,
+  "initial": "random",
+  "seed": 2026111901,
+  "initialization_entropy": [
+    2026111901,
+    0,
+    0,
+    0
+  ],
+  "dynamics_entropy": [
+    2026111901,
+    0,
+    0,
+    1
+  ],
+  "init_rng_after_state": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 143178447098532576449165874896536258242,
+      "inc": 180963768768208584249779006294928850557
+    },
+    "has_uint32": 1,
+    "uinteger": 1802355556
+  }
+}

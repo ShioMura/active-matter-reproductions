@@ -1,0 +1,28 @@
+{
+  "tag": "A20_stripe_seed2026111902",
+  "A": 20.0,
+  "alpha": 0.05,
+  "initial": "stripe",
+  "seed": 2026111902,
+  "initialization_entropy": [
+    2026111902,
+    1,
+    1,
+    0
+  ],
+  "dynamics_entropy": [
+    2026111902,
+    1,
+    1,
+    1
+  ],
+  "init_rng_after_state": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 141985304287979499195612368578191180420,
+      "inc": 31332874313424003668069271579640755555
+    },
+    "has_uint32": 0,
+    "uinteger": 2435485546
+  }
+}

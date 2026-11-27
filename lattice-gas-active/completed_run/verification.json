@@ -1,0 +1,8 @@
+{
+  "original_core_byte_identical": true,
+  "distinct_expected_conditions": 16,
+  "snapshot_count": 4016,
+  "all_checkpoint_pairs_present": true,
+  "all_stripe_initializations_correct": true,
+  "all_snapshots_recomputed_by_analysis": true
+}

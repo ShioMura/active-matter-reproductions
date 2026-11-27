@@ -1,0 +1,30 @@
+Python: 3.12.14 NumPy: 2.3.5
+Working directory: /workspace/scratch/ca1b66dacca0
+{
+  "periodic_move_and_tumble_before_hop": true,
+  "exclusion_and_blocked_tumbling": true,
+  "ballistic_and_empty_limits": true,
+  "independent_reference_2000_events": true,
+  "exact_SEP_36_states_and_structure_reference": true,
+  "analytic_orientation_kernel": true,
+  "periodic_structure_known_answers": true,
+  "state_and_rng_replay": true,
+  "status": "IMPLEMENTATION_CHECKS_PASSED"
+}
+Completed 1/16: A1_random_seed2026111901; elapsed 3.6 s
+Completed 2/16: A1_random_seed2026111902; elapsed 7.3 s
+Completed 3/16: A1_random_seed2026111903; elapsed 10.8 s
+Completed 4/16: A1_random_seed2026111904; elapsed 14.4 s
+Completed 5/16: A1_stripe_seed2026111901; elapsed 18.1 s
+Completed 6/16: A1_stripe_seed2026111902; elapsed 21.7 s
+Completed 7/16: A1_stripe_seed2026111903; elapsed 25.2 s
+Completed 8/16: A1_stripe_seed2026111904; elapsed 28.8 s
+Completed 9/16: A20_random_seed2026111901; elapsed 32.3 s
+Completed 10/16: A20_random_seed2026111902; elapsed 35.6 s
+Completed 11/16: A20_random_seed2026111903; elapsed 39.0 s
+Completed 12/16: A20_random_seed2026111904; elapsed 42.0 s
+Completed 13/16: A20_stripe_seed2026111901; elapsed 45.4 s
+Completed 14/16: A20_stripe_seed2026111902; elapsed 49.1 s
+Completed 15/16: A20_stripe_seed2026111903; elapsed 52.6 s
+Completed 16/16: A20_stripe_seed2026111904; elapsed 55.9 s
+PEP_Initialization_5000/completed_run

@@ -1,0 +1,269 @@
+Python: 3.12.14 NumPy: 2.3.5
+Working directory: /workspace/scratch/ca1b66dacca0
+{
+  "periodic_move_and_tumble_before_hop": true,
+  "exclusion_and_blocked_tumbling": true,
+  "ballistic_and_empty_limits": true,
+  "independent_reference_2000_events": true,
+  "exact_SEP_36_states_and_structure_reference": true,
+  "analytic_orientation_kernel": true,
+  "periodic_structure_known_answers": true,
+  "state_and_rng_replay": true,
+  "status": "IMPLEMENTATION_CHECKS_PASSED"
+}
+{
+  "technical_status": "PASS",
+  "verified_snapshots": 4016,
+  "contrasts": [
+    {
+      "A": 1.0,
+      "observable": "S_low",
+      "windows": [
+        {
+          "window": "earlier_mean",
+          "random_means": [
+            0.1772397258855026,
+            0.22824517827945684,
+            0.2591395843474906,
+            0.2715271754012531
+          ],
+          "stripe_means": [
+            0.28393867675583806,
+            0.3716237417465134,
+            0.22226966395681147,
+            0.2635913732080199
+          ],
+          "random_group_mean": 0.23403791597842577,
+          "stripe_group_mean": 0.2853558639167957,
+          "stripe_minus_random": 0.05131794793836991,
+          "random_range": [
+            0.1772397258855026,
+            0.2715271754012531
+          ],
+          "stripe_range": [
+            0.22226966395681147,
+            0.3716237417465134
+          ],
+          "range_ordering": 0
+        },
+        {
+          "window": "later_mean",
+          "random_means": [
+            0.27510372823007584,
+            0.24135009458962306,
+            0.3161723596159558,
+            0.24915994451846848
+          ],
+          "stripe_means": [
+            0.28681114259589197,
+            0.2900373297602922,
+            0.24652387995285277,
+            0.2236640161391758
+          ],
+          "random_group_mean": 0.2704465317385308,
+          "stripe_group_mean": 0.26175909211205317,
+          "stripe_minus_random": -0.008687439626477611,
+          "random_range": [
+            0.24135009458962306,
+            0.3161723596159558
+          ],
+          "stripe_range": [
+            0.2236640161391758,
+            0.2900373297602922
+          ],
+          "range_ordering": 0
+        }
+      ],
+      "outcome": "NOT_RESOLVED_BY_RANGE_RULE"
+    },
+    {
+      "A": 1.0,
+      "observable": "local_density_variance",
+      "windows": [
+        {
+          "window": "earlier_mean",
+          "random_means": [
+            0.008810400000000001,
+            0.00920192,
+            0.009773120000000001,
+            0.009587200000000002
+          ],
+          "stripe_means": [
+            0.009531040000000001,
+            0.010235840000000001,
+            0.009025440000000001,
+            0.009587360000000001
+          ],
+          "random_group_mean": 0.009343160000000001,
+          "stripe_group_mean": 0.009594920000000002,
+          "stripe_minus_random": 0.0002517600000000002,
+          "random_range": [
+            0.008810400000000001,
+            0.009773120000000001
+          ],
+          "stripe_range": [
+            0.009025440000000001,
+            0.010235840000000001
+          ],
+          "range_ordering": 0
+        },
+        {
+          "window": "later_mean",
+          "random_means": [
+            0.009326880000000001,
+            0.00913136,
+            0.010137120000000001,
+            0.0099304
+          ],
+          "stripe_means": [
+            0.009959520000000001,
+            0.009720640000000001,
+            0.0092472,
+            0.00915264
+          ],
+          "random_group_mean": 0.00963144,
+          "stripe_group_mean": 0.00952,
+          "stripe_minus_random": -0.00011143999999999911,
+          "random_range": [
+            0.00913136,
+            0.010137120000000001
+          ],
+          "stripe_range": [
+            0.00915264,
+            0.009959520000000001
+          ],
+          "range_ordering": 0
+        }
+      ],
+      "outcome": "NOT_RESOLVED_BY_RANGE_RULE"
+    },
+    {
+      "A": 20.0,
+      "observable": "S_low",
+      "windows": [
+        {
+          "window": "earlier_mean",
+          "random_means": [
+            2.803899958205187,
+            2.433482347259329,
+            1.9759638248891194,
+            1.308382250363607
+          ],
+          "stripe_means": [
+            2.523387145399592,
+            1.055312516047219,
+            2.558342314933162,
+            1.9664356038623358
+          ],
+          "random_group_mean": 2.1304320951793105,
+          "stripe_group_mean": 2.0258693950605773,
+          "stripe_minus_random": -0.10456270011873325,
+          "random_range": [
+            1.308382250363607,
+            2.803899958205187
+          ],
+          "stripe_range": [
+            1.055312516047219,
+            2.558342314933162
+          ],
+          "range_ordering": 0
+        },
+        {
+          "window": "later_mean",
+          "random_means": [
+            2.6574222076080343,
+            3.509237352680028,
+            1.6375281804809447,
+            2.9407728431848867
+          ],
+          "stripe_means": [
+            1.216076119581416,
+            1.4846519006833807,
+            1.3081785193000834,
+            1.4302005979475996
+          ],
+          "random_group_mean": 2.6862401459884735,
+          "stripe_group_mean": 1.3597767843781199,
+          "stripe_minus_random": -1.3264633616103536,
+          "random_range": [
+            1.6375281804809447,
+            3.509237352680028
+          ],
+          "stripe_range": [
+            1.216076119581416,
+            1.4846519006833807
+          ],
+          "range_ordering": -1
+        }
+      ],
+      "outcome": "NOT_RESOLVED_BY_RANGE_RULE"
+    },
+    {
+      "A": 20.0,
+      "observable": "local_density_variance",
+      "windows": [
+        {
+          "window": "earlier_mean",
+          "random_means": [
+            0.045365920000000004,
+            0.04708272,
+            0.04219712,
+            0.03864480000000001
+          ],
+          "stripe_means": [
+            0.045416,
+            0.03740128000000001,
+            0.05270079999999999,
+            0.046022240000000006
+          ],
+          "random_group_mean": 0.04332264,
+          "stripe_group_mean": 0.045385079999999994,
+          "stripe_minus_random": 0.0020624399999999918,
+          "random_range": [
+            0.03864480000000001,
+            0.04708272
+          ],
+          "stripe_range": [
+            0.03740128000000001,
+            0.05270079999999999
+          ],
+          "range_ordering": 0
+        },
+        {
+          "window": "later_mean",
+          "random_means": [
+            0.04549664,
+            0.051206560000000005,
+            0.04205648,
+            0.052645599999999994
+          ],
+          "stripe_means": [
+            0.0386112,
+            0.041969759999999995,
+            0.03904848,
+            0.03932576
+          ],
+          "random_group_mean": 0.047851319999999996,
+          "stripe_group_mean": 0.039738800000000005,
+          "stripe_minus_random": -0.008112519999999991,
+          "random_range": [
+            0.04205648,
+            0.052645599999999994
+          ],
+          "stripe_range": [
+            0.0386112,
+            0.041969759999999995
+          ],
+          "range_ordering": -1
+        }
+      ],
+      "outcome": "NOT_RESOLVED_BY_RANGE_RULE"
+    }
+  ],
+  "scientific_outcome": "NO_PERSISTENT_RANGE_SEPARATION_DETECTED",
+  "interpretation": "Descriptive finite-time result for these four seeds per condition. No statistical significance or equivalence claim. Overlap does not establish mixing or stationarity; separation does not identify phases.",
+  "decision": "STOP_FIXED_INITIALIZATION_TEST_COMPLETE",
+  "stationary_distribution_validated": false,
+  "training_data_qualified": false,
+  "automatic_successor_authorized": false
+}

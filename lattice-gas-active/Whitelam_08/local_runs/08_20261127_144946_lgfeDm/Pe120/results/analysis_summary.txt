@@ -1,0 +1,24 @@
+contrast              status
+W1: random-rectangle  within    27
+W2: random-rectangle  within    27
+random: W2-W1         within    27
+rectangle: W2-W1      within    27
+            contrast observable  estimate   lower90  upper90 status
+       random: W2-W1         f4 -0.001325 -0.003067 0.000417 within
+       random: W2-W1          X  0.007082 -0.010362 0.024526 within
+    rectangle: W2-W1         f4  0.000464 -0.001075 0.002003 within
+    rectangle: W2-W1          X -0.002673 -0.022084 0.016738 within
+W1: random-rectangle         f4  0.001600  0.000070 0.003129 within
+W1: random-rectangle          X  0.012975 -0.007885 0.033835 within
+W2: random-rectangle         f4 -0.000189 -0.001930 0.001552 within
+W2: random-rectangle          X  0.022731 -0.002124 0.047585 within
+                        f4         X
+group     window                    
+random    1       0.659327  0.761226
+          2       0.658002  0.768308
+rectangle 1       0.657727  0.748251
+          2       0.658191  0.745578
+                events  cpu_seconds  wall_seconds
+kind                                             
+pilot          1969240     0.112061      0.112338
+production  1424343000    75.257636     75.310579
